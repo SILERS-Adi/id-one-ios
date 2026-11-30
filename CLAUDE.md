@@ -4,9 +4,10 @@ Aplikacja iOS (Capacitor 8, Swift Package Manager) pokazująca `https://app.sile
 
 ## Status (30.11.2026)
 
-- Projekt wygenerowany i poprawiony na Windowsie; **ani razu nie zbudowany** (brak Maca), pierwsza budowa pokaże błędy.
-- Konto Apple Developer ownera aktywne. Identyfikator aplikacji: `pl.silers.idone`.
-- Brakuje: repo na GitHubie, sekretów, rekordu aplikacji w App Store Connect.
+- Pierwsza wersja 1.0 (budowa 2) wysłana do TestFlight 30.11.2026; na telefonie jeszcze nieuruchomiona, mikrofon niesprawdzony.
+- Repo `SILERS-Adi/id-one-ios` jest PUBLICZNE (decyzja ownera: darmowe budowanie; rozliczenia GitHuba blokowały prywatne). Żadnych kluczy ani danych osobowych w repo.
+- Aplikacja „ID ONE” istnieje w App Store Connect; sekrety repo ustawione.
+- Archiwum powstaje bez podpisu, podpis dystrybucyjny przy eksporcie (konto nie ma zarejestrowanych urządzeń, więc profil deweloperski nie powstanie).
 
 ## Budowa
 
