@@ -1,0 +1,13 @@
+{
+  "appId": "pl.silers.idone",
+  "appName": "ID One",
+  "webDir": "www",
+  "server": {
+    "url": "https://app.silers.pl/one",
+    "allowNavigation": ["app.silers.pl", "id.silers.pl", "konto.silers.pl"]
+  },
+  "ios": {
+    "backgroundColor": "#121416",
+    "limitsNavigationsToAppBoundDomains": false
+  }
+}

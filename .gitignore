@@ -1,0 +1,7 @@
+node_modules/
+ios/App/build/
+ios/App/output/
+ios/DerivedData/
+*.p8
+*.ipa
+*.xcarchive
